@@ -40,6 +40,7 @@ const urls = [
   { loc: `${baseUrl}/calculator`, priority: '0.9', changefreq: 'monthly' },
   { loc: `${baseUrl}/knowledge-hub`, priority: '0.9', changefreq: 'weekly' },
   { loc: `${baseUrl}/about-us`, priority: '0.8', changefreq: 'monthly' },
+  { loc: `${baseUrl}/careers`, priority: '0.8', changefreq: 'weekly' },
   { loc: `${baseUrl}/contact-us`, priority: '0.8', changefreq: 'monthly' },
   ...['silinder-hidrolik-pneumatik', 'selang-hidrolik-industri', 'process-valve'].map((s) => ({
     loc: `${baseUrl}/products/${s}`,

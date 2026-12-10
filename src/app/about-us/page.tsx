@@ -456,6 +456,43 @@ export default function AboutUsPage() {
           </div>
         </div>
       </section>
+
+      {/* Careers Invitation Banner */}
+      <section style={{ marginTop: '36px' }}>
+        <div className="belsa-container">
+          <div
+            style={{
+              background: '#FFFFFF',
+              border: '1px solid #E2E8F0',
+              borderRadius: '20px',
+              padding: '28px 32px',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              gap: '20px',
+              flexWrap: 'wrap',
+              boxShadow: '0 4px 20px rgba(0, 0, 0, 0.03)',
+            }}
+          >
+            <div>
+              <span className="belsa-page-eyebrow" style={{ display: 'inline-block', marginBottom: '6px' }}>
+                {isId ? 'Karir & Rekrutmen' : 'Careers & Recruitment'}
+              </span>
+              <h3 style={{ fontSize: '1.3rem', fontWeight: 800, color: 'var(--belsa-dark)', margin: '0 0 6px 0' }}>
+                {isId ? 'Ingin Bergabung dengan Tim Engineering & Manufaktur BELSA?' : 'Interested in Joining the BELSA Engineering & Manufacturing Team?'}
+              </h3>
+              <p style={{ margin: 0, fontSize: '0.92rem', color: 'var(--belsa-gray)', maxWidth: '640px', lineHeight: 1.6 }}>
+                {isId
+                  ? 'Lihat posisi yang sedang dibuka di PT. Rafitama Millenial Wahyudi dan Nabel Sakha Group serta kirim lamaran Anda langsung secara online.'
+                  : 'Explore current openings at PT. Rafitama Millenial Wahyudi and Nabel Sakha Group and submit your application directly online.'}
+              </p>
+            </div>
+            <Link href="/careers" className="btn-belsa-primary">
+              {isId ? 'Lihat Lowongan Karir' : 'Explore Careers'} &rarr;
+            </Link>
+          </div>
+        </div>
+      </section>
     </main>
   );
 }

@@ -111,6 +111,7 @@ export default function Footer() {
               <li className="hide-on-mobile"><Link href="/catalogue">{lang === 'id' ? 'Katalog Online' : 'Interactive Catalogue'}</Link></li>
               <li><Link href="/calculator">{lang === 'id' ? 'Kalkulator Teknis' : 'Engineering Calculator'}</Link></li>
               <li><Link href="/projects">{lang === 'id' ? 'Daftar Proyek' : 'Project Portfolio'}</Link></li>
+              <li><Link href="/careers">{lang === 'id' ? 'Karir' : 'Careers'}</Link></li>
               <li><Link href="/contact-us">{lang === 'id' ? 'Hubungi Kami' : 'Contact Us'}</Link></li>
             </ul>
           </div>

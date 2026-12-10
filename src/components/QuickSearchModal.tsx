@@ -137,6 +137,14 @@ export default function QuickSearchModal({ isOpen, onClose }: Props) {
       url: '/about-us',
     });
     list.push({
+      id: 'page_careers',
+      title: isId ? 'Karir & Lowongan Kerja BELSA' : 'Careers & Job Openings',
+      subtitle: 'Engineering, CNC Machining, Hydraulic Technician, Sales B2B',
+      category: isId ? 'Halaman' : 'Page',
+      type: 'page',
+      url: '/careers',
+    });
+    list.push({
       id: 'page_contact',
       title: isId ? 'Hubungi Kami & Permintaan Penawaran' : 'Contact Us & Quotation Inquiries',
       subtitle: 'Head Office Gading Serpong, WhatsApp, dan jam kerja',

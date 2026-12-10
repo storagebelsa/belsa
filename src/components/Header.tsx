@@ -117,6 +117,16 @@ export default function Header() {
       )
     },
     {
+      href: '/careers',
+      label: lang === 'id' ? 'Karir' : 'Careers',
+      icon: (
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <rect width="20" height="14" x="2" y="7" rx="2"/>
+          <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+        </svg>
+      )
+    },
+    {
       href: '/contact-us',
       label: tNav.contactUs,
       icon: (
@@ -140,7 +150,7 @@ export default function Header() {
           <nav>
             <ul className="belsa-nav-menu">
               {navLinks
-                .filter((link) => link.href !== '/' && link.href !== '/contact-us')
+                .filter((link) => link.href !== '/' && link.href !== '/contact-us' && link.href !== '/careers')
                 .map((link) => {
                 const isActive = pathname === link.href;
                 return (
