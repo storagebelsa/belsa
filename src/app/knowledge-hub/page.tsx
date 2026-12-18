@@ -89,7 +89,13 @@ async function getArticles(): Promise<ArticleItem[]> {
             ? matchDefault.date
             : new Date().toISOString().slice(0, 10),
           readTime: r.readTime || (matchDefault ? matchDefault.readTime : '5 min baca'),
-          image: r.imageUrl || r.image || (matchDefault ? matchDefault.image : '/images/belsa_og_logo.png'),
+          image: (() => {
+            const rawImg = String(r.imageUrl || r.image || '').trim();
+            if (matchDefault?.image?.startsWith('/images/') && (!rawImg || rawImg.includes('googleusercontent.com') || rawImg.includes('drive.google.com'))) {
+              return matchDefault.image;
+            }
+            return rawImg || matchDefault?.image || '/images/belsa_og_logo.png';
+          })(),
           tags: r.tags
             ? typeof r.tags === 'string'
               ? r.tags.split(',').map((t: string) => t.trim())

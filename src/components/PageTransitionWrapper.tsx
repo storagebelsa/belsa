@@ -24,16 +24,25 @@ const SCROLL_TARGET_SELECTOR = [
   '.footer-light-grid > *',
 ].join(', ');
 
-export default function RootTemplate({ children }: { children: React.ReactNode }) {
+export default function PageTransitionWrapper({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  const isFirstMount = useRef(true);
+  const prevPathnameRef = useRef<string | null>(null);
   const [isRouteSwitching, setIsRouteSwitching] = useState(false);
 
   useEffect(() => {
-    if (isFirstMount.current) {
-      isFirstMount.current = false;
+    const prev = prevPathnameRef.current;
+    prevPathnameRef.current = pathname;
+
+    if (prev === null) {
       return;
     }
+
+    // Skip loading veil when switching products/categories within /catalogue
+    if (prev.startsWith('/catalogue') && pathname.startsWith('/catalogue')) {
+      setIsRouteSwitching(false);
+      return;
+    }
+
     setIsRouteSwitching(true);
     const timer = setTimeout(() => {
       setIsRouteSwitching(false);
@@ -84,7 +93,6 @@ export default function RootTemplate({ children }: { children: React.ReactNode }
           if (entry.isIntersecting) {
             if (!hasEnteredMap.get(el)) {
               hasEnteredMap.set(el, true);
-              // Only animate elements entering from the lower part of the viewport
               if (entry.boundingClientRect.top > window.innerHeight * 0.45 && typeof el.animate === 'function') {
                 const prev = activeAnimMap.get(el);
                 if (prev) prev.cancel();
@@ -98,7 +106,6 @@ export default function RootTemplate({ children }: { children: React.ReactNode }
               }
             }
           } else {
-            // Only reset if the element has scrolled completely below the viewport
             if (entry.boundingClientRect.top >= window.innerHeight) {
               hasEnteredMap.set(el, false);
             }
@@ -141,7 +148,6 @@ export default function RootTemplate({ children }: { children: React.ReactNode }
         dirMap.set(el, dir);
 
         const rect = el.getBoundingClientRect();
-        // Mark elements already visible in the initial viewport so they don't re-animate until scrolled below
         if (rect.top < window.innerHeight * 0.92) {
           hasEnteredMap.set(el, true);
         } else {
@@ -172,7 +178,7 @@ export default function RootTemplate({ children }: { children: React.ReactNode }
   }, [pathname]);
 
   return (
-    <div key={pathname} className="belsa-page-transition-wrap">
+    <div className="belsa-page-transition-wrap">
       {isRouteSwitching && (
         <>
           <div className="belsa-route-progress-bar" aria-hidden="true" />

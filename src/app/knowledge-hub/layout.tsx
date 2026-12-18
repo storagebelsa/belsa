@@ -11,6 +11,9 @@ export const metadata: Metadata = {
     'rumus barlow pipa honing',
     'material seal hidrolik nbr fkm viton',
     'troubleshooting silinder hidrolik bocor',
+    'audit kebocoran angin pneumatik efisiensi energi',
+    'oli hidrolik overheating cara mengatasi',
+    'predictive maintenance hidrolik pneumatik',
     'belsa engineering knowledge'
   ],
   alternates: {

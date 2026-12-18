@@ -67,7 +67,13 @@ async function fetchLiveArticles(): Promise<ArticleItem[]> {
             ? matchDefault.date
             : new Date().toISOString().slice(0, 10),
           readTime: r.readTime || (matchDefault ? matchDefault.readTime : '5 min baca'),
-          image: r.imageUrl || r.image || (matchDefault ? matchDefault.image : '/images/belsa_og_logo.png'),
+          image: (() => {
+            const rawImg = String(r.imageUrl || r.image || '').trim();
+            if (matchDefault?.image?.startsWith('/images/') && (!rawImg || rawImg.includes('googleusercontent.com') || rawImg.includes('drive.google.com'))) {
+              return matchDefault.image;
+            }
+            return rawImg || matchDefault?.image || '/images/belsa_og_logo.png';
+          })(),
           tags: r.tags
             ? typeof r.tags === 'string'
               ? r.tags.split(',').map((t: string) => t.trim())
@@ -118,6 +124,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: `${title} | Engineering Knowledge Hub`,
     description,
+    keywords: article.tags,
     alternates: {
       canonical: `/knowledge-hub/${article.slug}`,
     },
@@ -159,5 +166,59 @@ export default async function ArticleDetailPage({ params }: Props) {
     notFound();
   }
 
-  return <ArticleDetailClient initialArticle={article} initialArticles={articles} />;
+  const title = article.title.id || article.title.en;
+  const description = article.summary.id || article.summary.en;
+  const imgUrl = resolveOgImageUrl(article.image);
+  const articleUrl = `https://belsa.id/knowledge-hub/${article.slug}`;
+
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Beranda', item: 'https://belsa.id' },
+          { '@type': 'ListItem', position: 2, name: 'Knowledge Hub', item: 'https://belsa.id/knowledge-hub' },
+          { '@type': 'ListItem', position: 3, name: title, item: articleUrl },
+        ],
+      },
+      {
+        '@type': 'TechArticle',
+        headline: title,
+        description,
+        image: [imgUrl],
+        datePublished: article.date,
+        dateModified: article.date,
+        author: {
+          '@type': 'Organization',
+          name: article.author || 'Tim Engineering BELSA',
+          url: 'https://belsa.id',
+        },
+        publisher: {
+          '@type': 'Organization',
+          name: 'BELSA (PT. Rafitama Millenial Wahyudi)',
+          url: 'https://belsa.id',
+          logo: {
+            '@type': 'ImageObject',
+            url: 'https://belsa.id/images/logo_clean.webp',
+          },
+        },
+        mainEntityOfPage: {
+          '@type': 'WebPage',
+          '@id': articleUrl,
+        },
+        keywords: article.tags.join(', '),
+      },
+    ],
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <ArticleDetailClient initialArticle={article} initialArticles={articles} />
+    </>
+  );
 }

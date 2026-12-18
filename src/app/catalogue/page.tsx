@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useMemo, useEffect } from 'react';
+import { useRouter } from 'next/navigation';
 import { useLanguage } from '@/context/LanguageContext';
 import { translations } from '@/lib/translations';
 import { GOOGLE_SCRIPT_URL } from '@/lib/googleSheetsConfig';
@@ -82,6 +83,7 @@ export function preloadProductImage(url?: string) {
 }
 
 export function CatalogueView({ initialSeriesSlug, initialProduct }: { initialSeriesSlug?: string; initialProduct?: BelsaProductSeries }) {
+  const router = useRouter();
   const { lang } = useLanguage();
   const t = translations[lang].cataloguePage;
 
@@ -223,6 +225,31 @@ export function CatalogueView({ initialSeriesSlug, initialProduct }: { initialSe
     setDynamicStrokeInput('');
   }, [selectedSeries]);
 
+  // Keep selectedSeries synced when route props change (e.g. /catalogue -> /catalogue/[slug])
+  useEffect(() => {
+    if (initialProduct) {
+      setSelectedSeries(initialProduct);
+      setSelectedCategory(initialProduct.category as BelsaCategory);
+      setExpandedCategory(initialProduct.category as BelsaCategory);
+      return;
+    }
+    if (initialSeriesSlug) {
+      const s = initialSeriesSlug.toLowerCase().trim();
+      const match = allSeries.find(
+        (item) =>
+          item.slug?.toLowerCase() === s ||
+          item.id.toLowerCase() === s ||
+          item.code.toLowerCase() === s ||
+          item.series.toLowerCase() === s
+      );
+      if (match) {
+        setSelectedSeries(match);
+        setSelectedCategory(match.category as BelsaCategory);
+        setExpandedCategory(match.category as BelsaCategory);
+      }
+    }
+  }, [initialProduct, initialSeriesSlug, allSeries]);
+
   // Handle selecting a product with automatic URL slug synchronization
   const handleSelectProduct = (s: BelsaProductSeries, cat?: BelsaCategory) => {
     setSelectedSeries(s);
@@ -233,7 +260,7 @@ export function CatalogueView({ initialSeriesSlug, initialProduct }: { initialSe
     }
     if (typeof window !== 'undefined') {
       const targetSlug = s.slug || s.id;
-      window.history.replaceState(null, '', `/catalogue/${encodeURIComponent(targetSlug)}`);
+      router.push(`/catalogue/${encodeURIComponent(targetSlug)}`, { scroll: false });
     }
   };
 

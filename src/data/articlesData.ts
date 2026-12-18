@@ -62,7 +62,7 @@ To calculate cylinder thrust output and air consumption for your plant operating
     },
     date: '2026-11-04',
     readTime: '5 min baca',
-    image: 'https://lh3.googleusercontent.com/d/1i0vhNCezAjfrZ-FGfT6-HZ1mOORNbJAE',
+    image: '/images/articles/panduan-standar-silinder-iso-15552.webp',
     tags: ['Pneumatik', 'ISO 15552', 'How to Order', 'Bore & Stroke']
   },
   {
@@ -124,7 +124,7 @@ Calculate your exact tube wall thickness and safety margin instantly using the [
     },
     date: '2026-11-02',
     readTime: '6 min baca',
-    image: 'https://lh3.googleusercontent.com/d/1XmMk5r0WKdVUlpsb013c2w7LdYeegg9g',
+    image: '/images/articles/rumus-barlow-ketebalan-pipa-honing-hidrolik.webp',
     tags: ['Hidrolik', 'Rumus Barlow', 'Honed Tube', 'Kalkulasi Teknik']
   },
   {
@@ -190,7 +190,7 @@ At BELSA, every cylinder series (such as BMG140, BMG210, and ACI) offers an opti
     },
     date: '2026-11-01',
     readTime: '4 min baca',
-    image: 'https://lh3.googleusercontent.com/d/1il_9N4p6AyZ5Co3OIB6l79ps0JyMF1sZ',
+    image: '/images/articles/material-seal-hidrolik-nbr-pu-viton-fkm.webp',
     tags: ['Seal Kit', 'Viton', 'Polyurethane', 'Maintenance']
   },
   {
@@ -252,7 +252,7 @@ For emergency overhaul consultation or bespoke replacement cylinders, reach our 
     },
     date: '2026-10-28',
     readTime: '5 min baca',
-    image: 'https://lh3.googleusercontent.com/d/1r6twZMcqbx_Ryf_wCPQkB4ET_jyK1RLs',
+    image: '/images/articles/penyebab-silinder-hidrolik-bocor-cara-mengatasi.webp',
     tags: ['Troubleshooting', 'Maintenance', 'Overhaul', 'Silinder Hidrolik']
   },
   {
@@ -304,7 +304,7 @@ The BELSA workshop supplies custom crimped hydraulic hose assemblies complete wi
     },
     date: '2026-10-22',
     readTime: '4 min baca',
-    image: 'https://lh3.googleusercontent.com/d/1p_ICSV5H2nAQG2NxHKR-_Qe0AHW_OYeE',
+    image: '/images/articles/panduan-memilih-selang-hidrolik-sae-100-r1-r2-4sp.webp',
     tags: ['Selang Hidrolik', 'Fittings', 'Tekanan Tinggi', 'SAE 100']
   },
   {
@@ -372,7 +372,7 @@ Request custom HPU CAD modeling and fabrication engineering at [Contact BELSA](/
     },
     date: '2026-10-18',
     readTime: '6 min baca',
-    image: 'https://lh3.googleusercontent.com/d/1z_QPFUWjKDYGOG9Xo7ulDVAOqV44l_5M',
+    image: '/images/articles/panduan-menghitung-kapasitas-tangki-pompa-hydraulic-power-unit-hpu.webp',
     tags: ['HPU', 'Power Unit', 'Tangki Hidrolik', 'Pompa Hidrolik', 'Flow Rate']
   },
   {
@@ -460,7 +460,7 @@ Calculate exact cylinder thrust, pull, and volume requirements instantly using t
     },
     date: '2026-10-15',
     readTime: '5 min baca',
-    image: 'https://lh3.googleusercontent.com/d/1iJadJ5b6K0Jn5NVv5NK4pSGYKIhcT1Gb',
+    image: '/images/articles/cara-menghitung-gaya-dorong-tarik-silinder-hidrolik-pneumatik.webp',
     tags: ['Kalkulasi Gaya', 'Bore & Stroke', 'Thrust Force', 'Pull Force', 'Silinder Industri']
   },
   {
@@ -518,7 +518,7 @@ Explore bespoke chrome rod fabrication or induction hardening solutions at [BELS
     },
     date: '2026-10-11',
     readTime: '5 min baca',
-    image: 'https://lh3.googleusercontent.com/d/1ksm3b6TwwI70Czbvz53ER6xZ78s53-Xc',
+    image: '/images/articles/standar-hard-chrome-plating-uji-salt-spray-batang-rod-silinder.webp',
     tags: ['Hard Chrome', 'Piston Rod', 'Salt Spray Test', 'Korosi', 'ASTM B117']
   },
   {
@@ -596,7 +596,7 @@ Explore full industrial valve datasheets, coil voltages, and subplate options in
     },
     date: '2026-10-06',
     readTime: '6 min baca',
-    image: 'https://lh3.googleusercontent.com/d/1_TO-ZSwKWrfSWLYeQOg5PrnSQOlqABfp',
+    image: '/images/articles/cara-membaca-simbol-solenoid-directional-valve-hidrolik-spool-center.webp',
     tags: ['Solenoid Valve', 'Directional Valve', 'ISO 1219', 'Spool Center', 'Hidrolik']
   },
   {
@@ -776,5 +776,191 @@ Browse BELSA ISO pneumatic cylinders and air system components in our [Product C
     readTime: '5 min baca',
     image: '/images/hero_cylinder_user.webp',
     tags: ['FRL Pneumatik', 'Air Filter Regulator', 'Pneumatik', 'Compressed Air', 'Maintenance']
+  },
+  {
+    id: 'pneumatic-leak-energy-audit',
+    slug: 'audit-kebocoran-angin-pneumatik-kerugian-listrik-kompresor',
+    category: 'Pneumatic & Energy Efficiency',
+    author: 'Tim Engineering BELSA',
+    title: {
+      id: 'Kebocoran Angin Pneumatik Dianggap Sepele? Ini Cara Hitung Kerugian Listriknya + Checklist Audit 5 Menit',
+      en: 'Compressed Air Leaks Cost More Than You Think: Compressor Energy Loss Calculation & 5-Minute Audit'
+    },
+    summary: {
+      id: 'Satu lubang bocor 3 mm pada sistem pneumatik 7 bar bisa membuang jutaan rupiah biaya listrik per tahun. Pelajari cara menghitung kerugian energi kompresor dan checklist audit 5 menit di lantai pabrik.',
+      en: 'A single 3 mm air leak at 7 bar wastes thousands of dollars in compressor electricity per year. Learn how to quantify compressed air energy loss and run a 5-minute plant floor leak audit.'
+    },
+    content: {
+      id: `Di banyak lantai pabrik di Indonesia, desisan angin kecil dari fitting selang PU atau rod seal silinder pneumatik sering dianggap hal biasa karena tidak mengotori lantai seperti oli hidrolik. Padahal, udara bertekanan (compressed air) adalah utilitas termahal di pabrik: hanya sekitar 10–15% energi listrik kompresor yang berubah menjadi kerja mekanis di silinder, sisanya terbuang sebagai panas.
+
+### Berapa Besar Kerugian Nyata dari Satu Titik Bocor?
+Pada tekanan kerja standar pabrik 6–7 bar (operasi 2 shift/hari, 300 hari/tahun, tarif listrik industri ± Rp 1.100–1.400/kWh), estimasi kerugian per titik kebocoran adalah:
+- **Lubang 1 mm (suara desis halus)**: Membuang ~60–75 L/menit udara (~0,4–0,5 kW daya kompresor) atau setara **Rp 4,5 – 5,5 Juta per tahun**.
+- **Lubang 3 mm (desisan jelas terdengar)**: Membuang ~550–650 L/menit (~3,5–4,2 kW) atau setara **Rp 38 – 46 Juta per tahun**.
+- **Lubang 6 mm (selang retak / fitting lepas)**: Membuang ~2.200+ L/menit (~14–16 kW) atau setara **Rp 150+ Juta per tahun**.
+
+### 4 Titik yang Paling Sering Bocor di Pabrik Indonesia
+1. **Push-in Fitting & Selang PU**: Karet O-ring di dalam fitting mengeras akibat suhu ruang pabrik yang panas atau selang tertekuk (kinking).
+2. **Rod Seal & Cushion Seal Silinder Pneumatik**: Debu dan kondensasi air menggores batang rod sehingga angin menyembur keluar tiap kali silinder bergerak.
+3. **Solenoid Valve Exhaust Port**: Jika angin terus keluar dari lubang pembuangan saat valve diam, artinya spool atau piston seal di silinder mengalami bypass internal.
+4. **FRL (Filter-Regulator-Lubricator) & Auto-Drain**: Mangkuk polikarbonat retak halus atau auto-drain macet dalam posisi terbuka.
+
+### Checklist Audit Kebocoran 5 Menit (Saat Mesin Idle / Istirahat Shift)
+1. **Menit 1–2 (Uji Dengar & Air Sabun)**: Dengarkan area manifold valve, FRL, dan silinder saat mesin berhenti namun kompresor menyala. Semprotkan air sabun pada fitting yang dicurigai—gelembung menandakan kebocoran aktif.
+2. **Menit 3 (Cek Pressure Drop Saat Idle)**: Tutup main valve atau biarkan sistem idle tanpa gerakan aktuator. Jika tekanan di gauge turun lebih dari 0,3–0,5 bar dalam 5 menit, jaringan pipa Anda mengalami kebocoran signifikan.
+3. **Menit 4 (Tagging Merah)**: Pasang label penanda pada setiap titik bocor agar tim maintenance bisa mengganti seal atau fitting saat planned stop.
+4. **Menit 5 (Turunkan Tekanan Berlebih)**: Cek apakah mesin sebenarnya cukup bekerja di 5,5 bar daripada dipaksa di 7,5 bar. Menurunkan tekanan 1 bar menghemat ~7% konsumsi daya kompresor dan memperpanjang umur seal.
+
+Untuk memilih silinder pneumatik standar ISO 15552 yang presisi atau menghitung ulang ukuran bore agar konsumsi angin tidak boros, gunakan [Kalkulator Silinder BELSA](/calculator) atau telusuri [Katalog Produk BELSA](/catalogue).`,
+      en: `On many factory floors, a faint hiss from a PU hose push-in fitting or pneumatic cylinder rod seal is often ignored because it leaves no messy oil puddle. However, compressed air is one of the most expensive utilities in manufacturing—only 10–15% of compressor electrical input becomes useful mechanical work.
+
+### How Much Does a Single Air Leak Actually Cost?
+At a typical 6–7 bar plant header pressure (operating 16 hours/day, 300 days/year):
+- **1 mm pinhole leak (barely audible)**: Wastes ~60–75 L/min (~0.4–0.5 kW continuous compressor load).
+- **3 mm leak (clearly audible hiss)**: Wastes ~550–650 L/min (~3.5–4.2 kW continuous load).
+- **6 mm leak (cracked hose / loose coupling)**: Wastes ~2,200+ L/min (~14–16 kW continuous load).
+
+### 4 Most Common Leak Points in Industrial Plants
+1. **Push-in Fittings & PU Tubing**: Internal O-rings harden under elevated ambient temperatures or side-loaded tubing.
+2. **Cylinder Rod & Cushion Seals**: Dust and moisture score the piston rod, allowing air to escape on every stroke.
+3. **Solenoid Valve Exhaust Ports**: Continuous air bleeding from an idle exhaust port indicates worn valve spools or internal piston seal bypass.
+4. **FRL Units & Auto-Drains**: Hairline cracks on polycarbonate bowls or stuck-open float drains.
+
+### 5-Minute Leak Audit Checklist (During Shift Break / Idle)
+1. **Minutes 1–2 (Listen & Soap Bubble Test)**: Inspect manifold banks, FRLs, and cylinders while compressors are pressurized and machines are idle.
+2. **Minute 3 (Idle Pressure Drop Check)**: Isolate a zone and watch the gauge; a drop exceeding 0.3–0.5 bar in 5 minutes signals major leakage.
+3. **Minute 4 (Red Tagging)**: Tag every leaking fitting or cylinder for scheduled replacement.
+4. **Minute 5 (Trim Excess Header Pressure)**: Dropping header pressure by 1 bar (e.g. from 7.5 bar to 6.5 bar where feasible) saves ~7% compressor energy.
+
+Calculate optimal cylinder bore sizing and air consumption in our [BELSA Cylinder Calculator](/calculator) or browse ISO pneumatic cylinders in our [Product Catalogue](/catalogue).`
+    },
+    date: '2026-12-18',
+    readTime: '6 min baca',
+    image: '/images/articles/audit-kebocoran-angin-pneumatik.png',
+    tags: ['Pneumatik', 'Efisiensi Energi', 'Kebocoran Angin', 'Maintenance']
+  },
+  {
+    id: 'hydraulic-oil-overheating-guide',
+    slug: 'oli-hidrolik-overheating-penyebab-dan-solusi-menyelamatkan-seal',
+    category: 'Hydraulic Power Unit & Maintenance',
+    author: 'Tim Engineering BELSA',
+    title: {
+      id: 'Oli Hidrolik Terlalu Panas (>65°C)? Ini 6 Penyebab Tersembunyi & Cara Menyelamatkan Seal Sebelum Downtime',
+      en: 'Hydraulic Oil Overheating (>65°C)? 6 Hidden Causes & How to Save Seals Before Sudden Downtime'
+    },
+    summary: {
+      id: 'Suhu oli hidrolik di atas 65°C mempercepat kerusakan seal hingga 2x lipat setiap kenaikan 10°C. Kenali 6 penyebab tersembunyi overheating di pabrik tropis dan langkah troubleshooting cepatnya.',
+      en: 'Hydraulic oil temperatures above 65°C cut seal and oil life in half for every 10°C rise. Discover 6 hidden causes of overheating in tropical factories and fast troubleshooting steps.'
+    },
+    content: {
+      id: `Banyak mesin press, injection molding, dan Hydraulic Power Unit (HPU) di Indonesia berjalan normal di pagi hari, namun mulai melambat atau tiba-tiba bocor di siang hari. Biang keladinya hampir selalu sama: oli hidrolik mengalami overheating.
+
+### Batas Suhu Aman Sistem Hidrolik
+- **40°C – 55°C (Zona Ideal)**: Viskositas oli berada pada titik optimal untuk melindungi pompa dan seal.
+- **55°C – 65°C (Zona Waspada)**: Laju oksidasi oli meningkat; segera periksa ventilasi dan kebersihan oil cooler.
+- **> 65°C – 80°C (Zona Bahaya)**: Setiap kenaikan 10°C di atas 60°C memangkas umur pakai oli dan seal elastomer (NBR) hingga setengahnya. Oli menjadi terlalu encer sehingga memicu keausan pompa dan internal bypass silinder.
+
+### 6 Penyebab Tersembunyi Oli Hidrolik Cepat Panas
+1. **Relief Valve Terus Membuka (Continuous Dumping)**: Jika setting tekanan relief valve terlalu dekat dengan tekanan kerja—atau ada kotoran mengganjal di poppet—oli bertekanan tinggi terus dibuang ke tangki dan berubah 100% menjadi energi panas.
+2. **Sirip Oil Cooler Tertutup Debu & Uap Minyak**: Pada air-cooled heat exchanger, debu pabrik menumpuk di sirip radiator sehingga pelepasan panas terhambat.
+3. **Internal Leakage pada Pompa atau Silinder**: Seal piston yang aus membuat oli bertekanan tinggi bocor halus melewati piston ke sisi balik, mempercepat pemanasan fluida.
+4. **Kapasitas Tangki HPU Kekecilan**: Tangki HPU idealnya menampung 3 hingga 5 kali lipat kapasitas flow rate pompa per menit (LPM) agar oli sempat melepaskan panas dan gelembung udara.
+5. **Viskositas Oli Tidak Sesuai Iklim Tropis**: Di ruang pabrik bersuhu 32–36°C, oli yang terlalu encer kehilangan lapisan film pelumas saat sistem bekerja di beban tinggi.
+6. **Pompa Bekerja Penuh Saat Mesin Idle**: Sistem fixed-displacement pump tanpa unloading valve terus memompa oli melewati tahanan saat mesin menunggu siklus berikutnya.
+
+### Langkah Troubleshooting Cepat 10 Menit
+1. **Gunakan Termometer Infrared (IR Gun)**: Ukur suhu di tangki, pipa masuk cooler, pipa keluar cooler, dan body relief valve. Jika jalur relief valve jauh lebih panas, periksa setting tekanan atau bersihkan cartridge-nya.
+2. **Bandingkan Suhu Inlet vs Outlet Cooler**: Jika suhu masuk dan keluar hampir sama, bersihkan sirip radiator atau cek aliran air pendingin.
+3. **Upgrade ke Seal Viton (FKM) untuk Area Panas**: Jika mesin bekerja dekat oven, tungku, atau die casting, ganti seal NBR standar (maks ~100°C) dengan material Viton FKM yang tahan hingga 200°C.
+
+Pelajari juga [Panduan Menghitung Kapasitas Tangki & Pompa HPU](/knowledge-hub/panduan-menghitung-kapasitas-tangki-pompa-hydraulic-power-unit-hpu) atau lihat opsi silinder hidrolik BELSA dengan seal tahan panas di [Katalog Teknis BELSA](/catalogue).`,
+      en: `Many hydraulic presses, injection molding machines, and Hydraulic Power Units (HPUs) run smoothly in the morning, only to lose speed or develop sudden leaks by midday. The culprit is almost always hydraulic oil overheating.
+
+### Safe Operating Temperature Limits
+- **40°C – 55°C (Ideal Zone)**: Optimal oil viscosity and lubricating film thickness.
+- **55°C – 65°C (Caution Zone)**: Oxidation accelerates; inspect ventilation and cooler cleanliness.
+- **> 65°C – 80°C (Danger Zone)**: Every 10°C rise above 60°C cuts oil and standard NBR seal lifespan in half, thinning the oil and accelerating pump wear.
+
+### 6 Hidden Causes of Hydraulic Overheating
+1. **Relief Valve Continuous Dumping**: A relief valve set too close to working pressure—or fouled by debris—dumps pressurized oil straight to tank, converting pressure directly into heat.
+2. **Clogged Oil Cooler Fins**: Factory dust and oil mist coat air-cooled heat exchanger fins, blocking heat transfer.
+3. **Internal Piston Seal or Pump Bypass**: Worn seals allow high-pressure oil to slip across to the return side, generating continuous friction heat.
+4. **Undersized HPU Reservoir**: An HPU tank should hold 3 to 5 times the pump's LPM flow rate to allow adequate dwell time for cooling and deaeration.
+5. **Wrong Oil Viscosity Grade**: High ambient plant temperatures (32–36°C) require careful ISO VG selection to preserve film strength.
+6. **Full-Flow Pumping During Idle**: Fixed-displacement pumps without unloading circuits continuously circulate oil under restriction between machine cycles.
+
+### 10-Minute Fast Troubleshooting
+1. **Scan with an IR Thermometer**: Check tank, cooler inlet/outlet, and relief valve body temperatures. A hot relief drain line indicates continuous bypassing.
+2. **Verify Cooler Delta-T**: Minimal temperature drop across the cooler signals fouled fins or blocked cooling water flow.
+3. **Upgrade to Viton (FKM) Seals**: For high-ambient or hot-process equipment, specify Viton seals rated up to 200°C.
+
+Read our [HPU Tank & Pump Sizing Guide](/knowledge-hub/panduan-menghitung-kapasitas-tangki-pompa-hydraulic-power-unit-hpu) or explore heavy-duty BELSA cylinders in our [Product Catalogue](/catalogue).`
+    },
+    date: '2026-12-18',
+    readTime: '6 min baca',
+    image: '/images/articles/oli-hidrolik-overheating.png',
+    tags: ['Hidrolik', 'Overheating', 'Oli Hidrolik', 'HPU', 'Seal']
+  },
+  {
+    id: 'predictive-maintenance-practical-guide',
+    slug: 'predictive-maintenance-hidrolik-pneumatik-tanpa-sensor-mahal',
+    category: 'Reliability & Smart Maintenance',
+    author: 'Tim Engineering BELSA',
+    title: {
+      id: 'Dari Preventive ke Predictive Maintenance Hidrolik & Pneumatik: Panduan Praktis Tanpa Sensor Mahal',
+      en: 'From Preventive to Predictive Maintenance in Hydraulics & Pneumatics: Practical Guide Without Expensive Sensors'
+    },
+    summary: {
+      id: 'Tren industri 2026 mengarah ke Predictive Maintenance (PdM). Pelajari cara tim maintenance pabrik mendeteksi gejala awal kerusakan pompa, valve, dan silinder sebelum breakdown tanpa harus langsung investasi IoT mahal.',
+      en: 'Industrial maintenance in 2026 is shifting to Predictive Maintenance (PdM). Learn how plant teams can catch early pump, valve, and cylinder wear before breakdown without expensive IoT hardware.'
+    },
+    content: {
+      id: `Memasuki tahun 2026, hampir semua diskusi manufaktur membahas Predictive Maintenance (PdM)—mendeteksi kerusakan komponen sebelum mesin mati mendadak (unplanned downtime). Namun di lapangan, banyak tim maintenance ragu memulai karena mengira PdM harus langsung memasang puluhan sensor IoT mahal.
+
+Padahal, esensi Predictive Maintenance adalah membaca tren kondisi mesin (condition monitoring), bukan sekadar harga sensornya. Anda dapat menerapkan PdM di sistem hidrolik dan pneumatik hari ini menggunakan alat ukur sederhana yang sudah ada di workshop.
+
+### Perbedaan Pola Maintenance di Pabrik
+1. **Reactive (Tunggu Rusak)**: Mesin berhenti mendadak, produksi terhenti, dan pembelian sparepart darurat memakan biaya tertinggi.
+2. **Preventive (Jadwal Waktu)**: Mengganti seal atau filter tiap 6 bulan meski kondisinya masih prima, atau justru kecolongan rusak lebih cepat saat beban kerja naik.
+3. **Predictive (Berbasis Kondisi Aktual)**: Memantau perubahan tren suhu, cycle time, warna oli, dan suara sehingga penggantian dilakukan tepat sebelum komponen gagal.
+
+### 4 Parameter PdM Hemat Biaya untuk Hidrolik & Pneumatik
+- **1. Cycle Time Silinder (Stopwatch / Timer PLC)**: Jika waktu langkah silinder melambat lebih dari 10% dibanding kondisi normal, itu sinyal awal internal bypass pada seal piston atau penurunan tekanan (pressure drop) di FRL/filter.
+- **2. Suhu Operasi (IR Thermometer Gun)**: Kenaikan suhu rumah pompa atau valve lebih dari 10°C dibanding baseline menandakan gesekan internal meningkat, relief valve bocor, atau oil cooler mulai kotor.
+- **3. Kejernihan & Warna Oli (Botol Sampel Kaca)**: Oli yang tampak keruh seperti susu menandakan kontaminasi air, sedangkan oli berbusa menandakan udara masuk di sisi hisap pompa (kavitasi).
+- **4. Suara & Getaran (Stetoskop Mekanik / Inspeksi Langsung)**: Bunyi ketukan tajam menandakan kavitasi atau filter hisap mampet, sedangkan dengung kasar sering berasal dari kopling motor-pompa yang mulai tidak lurus (misalignment).
+
+### Cara Memulai Dalam 3 Langkah Minggu Ini
+1. **Catat Baseline Sehat Mesin Kritis**: Pilih 3–5 mesin paling vital di lini produksi, lalu catat cycle time, tekanan kerja, dan suhu normalnya saat kondisi prima.
+2. **Gunakan Kartu Tren Mingguan**: Jangan hanya mencentang "OK", tetapi tuliskan angkanya (misalnya: Minggu 1: 52°C → Minggu 4: 58°C → Minggu 6: 63°C). Tren kenaikan inilah yang memberi peringatan dini.
+3. **Siapkan Sparepart Terencana**: Saat tren mulai menunjukkan gejala keausan seal atau selang, Anda memiliki waktu 1–2 minggu untuk menyiapkan penggantian secara terencana tanpa tekanan downtime darurat.
+
+Butuh komponen pengganti yang siap pasang (drop-in replacement) untuk jadwal maintenance terencana Anda? Telusuri spesifikasi lengkap di [Katalog Teknis BELSA](/catalogue) atau hubungi tim teknis kami di [Hubungi Kami](/contact-us).`,
+      en: `Industrial maintenance in 2026 is rapidly shifting toward Predictive Maintenance (PdM)—catching component degradation before unplanned downtime strikes. However, many plant teams hesitate to start because they assume PdM requires expensive IoT sensor networks.
+
+In reality, Predictive Maintenance is fundamentally about tracking condition trends rather than the price tag of the sensor. You can apply practical PdM to hydraulic and pneumatic systems today using basic workshop instruments.
+
+### Shifting Maintenance Mindsets
+1. **Reactive (Run-to-Failure)**: Sudden breakdown, halted production, and costly rush spare-part orders.
+2. **Preventive (Time-Based)**: Replacing seals or filters on a fixed calendar regardless of actual wear—or suffering unexpected failures under heavy loads.
+3. **Predictive (Condition-Based)**: Tracking subtle shifts in temperature, cycle time, oil clarity, and acoustics to schedule maintenance right before failure.
+
+### 4 Low-Cost PdM Indicators for Hydraulics & Pneumatics
+- **1. Cylinder Cycle Time (Stopwatch / PLC Timer)**: A cycle slowing down by more than 10% signals early internal piston seal bypass or clogged FRL/hydraulic filters.
+- **2. Operating Temperature (IR Thermometer Gun)**: A >10°C rise on pump or valve housings compared to baseline indicates increased internal friction, relief valve bypassing, or cooler fouling.
+- **3. Oil Clarity & Color (Clear Sample Bottle)**: Milky oil indicates water ingress, while persistent foaming points to suction-side air ingress or cavitation.
+- **4. Sound & Vibration (Mechanic's Stethoscope)**: Sharp knocking suggests cavitation or a clogged suction strainer; harsh humming often points to pump-motor coupling misalignment.
+
+### 3 Steps to Start This Week
+1. **Record Healthy Baselines**: Pick 3–5 critical machines and log normal cycle times, operating pressures, and temperatures.
+2. **Log Weekly Numbers Instead of Checkmarks**: Track actual values (e.g., 52°C → 58°C → 63°C) so upward trends become visible early.
+3. **Plan Spare Parts Ahead**: Early warnings give you 1–2 weeks to order drop-in replacement seals, hoses, or cylinders without emergency downtime.
+
+Explore drop-in replacement cylinders, valves, and hoses in our [BELSA Technical Catalogue](/catalogue) or consult our engineering team via [Contact Us](/contact-us).`
+    },
+    date: '2026-12-18',
+    readTime: '5 min baca',
+    image: '/images/articles/predictive-maintenance-tanpa-sensor-mahal.png',
+    tags: ['Predictive Maintenance', 'Troubleshooting', 'Hidrolik', 'Pneumatik', 'Reliability']
   }
 ];

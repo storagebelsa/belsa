@@ -7,6 +7,7 @@ import WhatsAppWidget from '@/components/WhatsAppWidget';
 import { LanguageProvider } from '@/context/LanguageContext';
 import { RfqProvider } from '@/context/RfqContext';
 import RfqDrawer from '@/components/RfqDrawer';
+import PageTransitionWrapper from '@/components/PageTransitionWrapper';
 
 const barlow = Barlow({
   subsets: ['latin'],
@@ -248,7 +249,7 @@ export default function RootLayout({
         <LanguageProvider>
           <RfqProvider>
             <Header />
-            {children}
+            <PageTransitionWrapper>{children}</PageTransitionWrapper>
             <Footer />
             <WhatsAppWidget />
             <RfqDrawer />

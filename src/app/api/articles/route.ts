@@ -79,6 +79,12 @@ export async function GET() {
             (matchDefault ? matchDefault.slug : (r.id && !String(r.id).startsWith('art_') ? r.id : `artikel-${idx + 1}`));
 
           const resolvedId = r.id || (matchDefault ? matchDefault.id : `art_${idx + 1}`);
+          const rawSheetImg = String(r.imageUrl || r.image || '').trim();
+          const resolvedImage =
+            matchDefault?.image?.startsWith('/images/') &&
+            (!rawSheetImg || rawSheetImg.includes('googleusercontent.com') || rawSheetImg.includes('drive.google.com'))
+              ? matchDefault.image
+              : (rawSheetImg || matchDefault?.image || '/images/belsa_og_logo.png');
 
           return {
             id: resolvedId,
@@ -90,7 +96,7 @@ export async function GET() {
             content: { id: r.contentId || r.content || '', en: r.contentEn || r.content || '' },
             date: r.date ? (typeof r.date === 'string' && r.date.includes('T') ? r.date.slice(0, 10) : String(r.date).slice(0, 10)) : new Date().toISOString().slice(0, 10),
             readTime: r.readTime || '5 min baca',
-            image: r.imageUrl || r.image || '/images/belsa_og_logo.png',
+            image: resolvedImage,
             tags: r.tags ? (typeof r.tags === 'string' ? r.tags.split(',').map((t: string) => t.trim()) : r.tags) : ['Teknik']
           };
         });
