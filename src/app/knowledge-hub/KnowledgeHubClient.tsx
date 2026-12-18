@@ -13,6 +13,11 @@ export default function KnowledgeHubClient({ initialArticles }: { initialArticle
   const [articles, setArticles] = useState<ArticleItem[]>(initialArticles);
   const [searchQuery, setSearchQuery] = useState('');
   const [selectedTag, setSelectedTag] = useState<string>('all');
+  const [visibleCount, setVisibleCount] = useState<number>(9);
+
+  useEffect(() => {
+    setVisibleCount(9);
+  }, [selectedTag, searchQuery]);
 
   // Background sync to catch live additions
   useEffect(() => {
@@ -35,18 +40,25 @@ export default function KnowledgeHubClient({ initialArticles }: { initialArticle
   }, [articles]);
 
   const filteredArticles = useMemo(() => {
-    return articles.filter((art) => {
-      const matchCat = selectedTag === 'all' || art.category === selectedTag;
-      const q = searchQuery.toLowerCase().trim();
-      const matchQuery =
-        !q ||
-        art.title[lang].toLowerCase().includes(q) ||
-        art.summary[lang].toLowerCase().includes(q) ||
-        art.category.toLowerCase().includes(q) ||
-        art.tags.some((t) => t.toLowerCase().includes(q));
-      return matchCat && matchQuery;
-    });
+    return articles
+      .filter((art) => {
+        const matchCat = selectedTag === 'all' || art.category === selectedTag;
+        const q = searchQuery.toLowerCase().trim();
+        const matchQuery =
+          !q ||
+          art.title[lang].toLowerCase().includes(q) ||
+          art.summary[lang].toLowerCase().includes(q) ||
+          art.category.toLowerCase().includes(q) ||
+          art.tags.some((t) => t.toLowerCase().includes(q));
+        return matchCat && matchQuery;
+      })
+      .sort((a, b) => (b.date || '').localeCompare(a.date || ''));
   }, [articles, selectedTag, searchQuery, lang]);
+
+  const visibleArticles = useMemo(
+    () => filteredArticles.slice(0, visibleCount),
+    [filteredArticles, visibleCount]
+  );
 
   return (
     <main style={{ padding: '50px 0 80px', background: '#FAFAFA' }}>
@@ -170,7 +182,7 @@ export default function KnowledgeHubClient({ initialArticles }: { initialArticle
       <section style={{ padding: '10px 0 60px' }}>
         <div className="belsa-container" style={{ padding: '0 20px' }}>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(340px, 1fr))', gap: '28px' }}>
-            {filteredArticles.map((art) => (
+            {visibleArticles.map((art) => (
               <div
                 key={art.slug}
                 className="belsa-article-card"
@@ -295,6 +307,34 @@ export default function KnowledgeHubClient({ initialArticles }: { initialArticle
               </div>
             ))}
           </div>
+
+          {filteredArticles.length > visibleCount && (
+            <div style={{ display: 'flex', justifyContent: 'center', marginTop: '36px' }}>
+              <button
+                type="button"
+                onClick={() => setVisibleCount((prev) => prev + 9)}
+                style={{
+                  background: '#FFFFFF',
+                  color: '#0F172A',
+                  border: '1.5px solid #CBD5E1',
+                  padding: '12px 28px',
+                  borderRadius: '12px',
+                  fontSize: '0.95rem',
+                  fontWeight: 700,
+                  cursor: 'pointer',
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '8px',
+                  boxShadow: '0 2px 8px rgba(15, 23, 42, 0.05)',
+                  transition: 'all 0.2s ease',
+                }}
+              >
+                {isId
+                  ? `Muat Artikel Lainnya (${filteredArticles.length - visibleCount} lagi)`
+                  : `Load More Articles (${filteredArticles.length - visibleCount} more)`}
+              </button>
+            </div>
+          )}
 
           {filteredArticles.length === 0 && (
             <div style={{ textAlign: 'center', padding: '60px 20px', color: '#64748B', background: '#FFFFFF', borderRadius: '16px', border: '1px solid #E2E8F0' }}>

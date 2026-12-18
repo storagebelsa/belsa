@@ -860,7 +860,7 @@ export function CatalogueView({ initialSeriesSlug, initialProduct }: { initialSe
             padding: '28px 24px',
             boxShadow: '0 4px 25px -4px rgba(0,0,0,0.05)'
           }}>
-            <div key={selectedSeries.id} className="cat-content-animate">
+            <div>
 
             {/* Top Sheet Header */}
             <div style={{
@@ -1032,9 +1032,9 @@ export function CatalogueView({ initialSeriesSlug, initialProduct }: { initialSe
                     maxWidth: '100%',
                     objectFit: 'contain',
                     filter: 'drop-shadow(0 10px 18px rgba(0,0,0,0.08))',
-                    opacity: isImageLoading ? 0 : 1,
-                    transform: isImageLoading ? 'scale(0.96)' : 'scale(1)',
-                    transition: 'opacity 0.22s ease-out, transform 0.22s cubic-bezier(0.16, 1, 0.3, 1)',
+                    opacity: isImageLoading ? 0.72 : 1,
+                    transform: 'scale(1)',
+                    transition: 'opacity 0.15s ease-out',
                     zIndex: 1
                   }}
                 />
