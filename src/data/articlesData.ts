@@ -654,7 +654,7 @@ Explore standard ISO and custom mounting configurations in the [BELSA Technical 
     },
     date: '2026-11-18',
     readTime: '6 min baca',
-    image: '/images/cat_pillar_cylinder.webp',
+    image: '/images/articles/panduan-memilih-mounting-silinder-hidrolik-mencegah-buckling.webp',
     tags: ['Mounting Silinder', 'Flange', 'Clevis', 'Trunnion', 'Rod Buckling']
   },
   {
@@ -716,7 +716,7 @@ Need oil flushing advice, filtration upgrades, or cylinder honing repairs caused
     },
     date: '2026-11-19',
     readTime: '6 min baca',
-    image: '/images/facility_metrology_inspection.webp',
+    image: '/images/articles/standar-kebersihan-oli-hidrolik-iso-4406-pemilihan-filter.webp',
     tags: ['ISO 4406', 'Oli Hidrolik', 'Filter Hidrolik', 'Maintenance HPU', 'Kontaminasi']
   },
   {
@@ -774,7 +774,7 @@ Browse BELSA ISO pneumatic cylinders and air system components in our [Product C
     },
     date: '2026-11-20',
     readTime: '5 min baca',
-    image: '/images/hero_cylinder_user.webp',
+    image: '/images/articles/panduan-memilih-frl-filter-regulator-lubricator-pneumatik.webp',
     tags: ['FRL Pneumatik', 'Air Filter Regulator', 'Pneumatik', 'Compressed Air', 'Maintenance']
   },
   {
